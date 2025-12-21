@@ -323,8 +323,7 @@ export default function Portfolio() {
           <h2 className="text-4xl font-bold mb-12 text-center animate-fade-in">Let's Work Together</h2>
           <div className="max-w-2xl mx-auto space-y-8">
             <p className="text-center text-slate-300 leading-relaxed animate-fade-in-up">
-              I'm always interested in hearing about new projects and opportunities. Whether you have a question or just
-              want to say hi, feel free to get in touch!
+              I am currently open to new opportunities and collaborations. If you are looking for a dedicated developer to bring value to your team or have a project in mind, please feel free to reach out.
             </p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
               <a
