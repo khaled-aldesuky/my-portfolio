@@ -7,7 +7,7 @@ This is the source code for my personal portfolio website. Built to showcase my 
 <br />
 
 <div align="center">
-  <a href="https://khaledportfolioh.netlify.app/" target="_blank">
+  <a href="[https://khaledportfolioh.netlify.app/](https://khaledib-portfolio.vercel.app/)" target="_blank">
     <img src="https://img.shields.io/badge/View_Live_Demo-🚀-06B6D4?style=for-the-badge&logoColor=white" alt="Live Demo"/>
   </a>
 </div>
