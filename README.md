@@ -12,7 +12,11 @@
 
 ---
 
-## About
+## Portfolio preview
+
+[![Preview of Khaled's portfolio website](public/portfolio-preview.png)](https://khaledib-portfolio.vercel.app/)
+
+**Visit the live portfolio:** [khaledib-portfolio.vercel.app](https://khaledib-portfolio.vercel.app/) — publicly accessible without signing in.
 
 This repository contains the source code for my personal portfolio. It presents my professional experience, selected projects, technical skills, certifications, education, and leadership experience in a responsive web experience.
 
