@@ -330,7 +330,7 @@ export function PortfolioView({ data }: { data: PortfolioContent }) {
           <h2 className="text-4xl font-bold mb-12 animate-fade-in-left">Certifications</h2>
           <ul className="flex flex-wrap gap-3">
             {data.certificates.map((certificate) => (
-              <li key={certificate} className="px-4 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-lg">
+              <li key={certificate} className="px-4 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-lg transition hover:border-cyan-400 hover:text-cyan-400 hover:scale-110 hover:shadow-lg hover:shadow-cyan-500/20">
                 {certificate}
               </li>
             ))}
